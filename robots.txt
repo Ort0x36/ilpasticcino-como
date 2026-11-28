@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://ilpasticcino-como.vercel.app/sitemap.xml
